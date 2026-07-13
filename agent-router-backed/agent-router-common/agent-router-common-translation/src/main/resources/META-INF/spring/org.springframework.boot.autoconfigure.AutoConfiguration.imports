@@ -1,0 +1,6 @@
+com.volunteer.common.translation.config.TranslationConfig
+com.volunteer.common.translation.core.impl.DeptNameTranslationImpl
+com.volunteer.common.translation.core.impl.DictTypeTranslationImpl
+com.volunteer.common.translation.core.impl.OssUrlTranslationImpl
+com.volunteer.common.translation.core.impl.UserNameTranslationImpl
+com.volunteer.common.translation.core.impl.NicknameTranslationImpl

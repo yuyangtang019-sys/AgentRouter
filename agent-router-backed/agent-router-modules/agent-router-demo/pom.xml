@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.volunteer</groupId>
+        <artifactId>agent-router-modules</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>agent-router-demo</artifactId>
+
+    <description>
+        demo模块
+    </description>
+
+    <dependencies>
+        <!--minio-->
+        <dependency>
+            <groupId>io.minio</groupId>
+            <artifactId>minio</artifactId>
+            <version>8.2.1</version>
+        </dependency>
+        <!-- 通用工具-->
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-doc</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-sms</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-mail</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-redis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-idempotent</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-mybatis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-log</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-excel</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-security</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-ratelimiter</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-translation</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-sensitive</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-encrypt</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-tenant</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-websocket</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.google.api.grpc</groupId>
+            <artifactId>proto-google-common-protos</artifactId>
+            <version>2.41.0</version>
+            <scope>compile</scope>
+        </dependency>
+
+    </dependencies>
+
+</project>

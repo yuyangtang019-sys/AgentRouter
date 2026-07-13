@@ -1,0 +1,41 @@
+name: 缺陷报告
+description: 报告可复现的问题，请勿粘贴任何真实密钥或用户数据
+title: "[缺陷] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: 请先删除日志中的密码、Token、Authorization、Cookie、内部地址和用户数据。
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 说明预期行为和实际行为。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 提供不包含敏感信息的最小复现步骤。
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: 影响组件
+      options:
+        - 前端
+        - Spring Boot 后端
+        - FastAPI AI 服务
+        - Docker / 基础设施
+        - 文档
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: 已执行检查
+      description: 填写测试、构建或诊断命令及脱敏后的结果。
+

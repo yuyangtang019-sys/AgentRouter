@@ -1,0 +1,110 @@
+# 环境变量文件
+.env
+.env.*
+!.env.example
+
+# 密钥与证书
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
+credentials/
+
+# IDE
+.idea/
+.vscode/
+.agents/
+.claude/
+*.iml
+.classpath
+.project
+.settings/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志
+*.log
+logs/
+log/
+
+# 运行数据
+data/
+runtime/
+tmp/
+temp/
+uploads/
+downloads/
+storage/
+.local-tools/
+.pnpm-store/
+
+# 数据库文件与转储
+*.sql
+!schema/
+!schema/**/*.sql
+*.dump
+*.db
+*.db.json
+*.sqlite
+*.sqlite3
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+.mvn/timing.properties
+.flattened-pom.xml
+
+# Node
+node_modules/
+dist/
+coverage/
+**/.husky/_/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+test_out.json
+
+# MinIO、Redis 与 MariaDB 本地数据
+minio-data/
+redis-data/
+mariadb-data/
+mysql-data/
+
+# 本地和生产配置
+application-local.yml
+application-local.yaml
+application-local.properties
+application-prod.yml
+application-prod.yaml
+application-prod.properties
+application-pre.yml
+application-pre.yaml
+application-pre.properties
+docker-compose.override.yml
+
+# 压缩包与生成包
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# 本次发布过程的本地工作文档
+docs/superpowers/

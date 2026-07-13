@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>agent-router-backed</artifactId>
+        <groupId>com.volunteer</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>agent-router-common-bom</module>
+        <module>agent-router-common-social</module>
+        <module>agent-router-common-core</module>
+        <module>agent-router-common-doc</module>
+        <module>agent-router-common-excel</module>
+        <module>agent-router-common-idempotent</module>
+        <module>agent-router-common-job</module>
+        <module>agent-router-common-log</module>
+        <module>agent-router-common-mail</module>
+        <module>agent-router-common-mybatis</module>
+        <module>agent-router-common-oss</module>
+        <module>agent-router-common-ratelimiter</module>
+        <module>agent-router-common-redis</module>
+        <module>agent-router-common-satoken</module>
+        <module>agent-router-common-security</module>
+        <module>agent-router-common-sms</module>
+        <module>agent-router-common-web</module>
+        <module>agent-router-common-translation</module>
+        <module>agent-router-common-sensitive</module>
+        <module>agent-router-common-json</module>
+        <module>agent-router-common-encrypt</module>
+        <module>agent-router-common-tenant</module>
+        <module>agent-router-common-websocket</module>
+        <module>agent-router-common-sse</module>
+    </modules>
+
+    <artifactId>agent-router-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        common 通用模块
+    </description>
+
+</project>

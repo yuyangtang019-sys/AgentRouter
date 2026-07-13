@@ -1,0 +1,3 @@
+com.volunteer.common.encrypt.config.EncryptorAutoConfiguration
+com.volunteer.common.encrypt.config.ApiDecryptAutoConfiguration
+

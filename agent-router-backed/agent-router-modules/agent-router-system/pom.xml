@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.volunteer</groupId>
+        <artifactId>agent-router-modules</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>agent-router-system</artifactId>
+
+    <description>
+        system系统模块
+    </description>
+
+    <dependencies>
+        <!-- 通用工具-->
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-doc</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-mybatis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-translation</artifactId>
+        </dependency>
+
+        <!-- OSS功能模块 -->
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-oss</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-log</artifactId>
+        </dependency>
+
+        <!-- excel-->
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-excel</artifactId>
+        </dependency>
+
+        <!-- SMS功能模块 -->
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-sms</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-tenant</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-security</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-idempotent</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-sensitive</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-encrypt</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-websocket</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.volunteer</groupId>
+            <artifactId>agent-router-common-sse</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>
